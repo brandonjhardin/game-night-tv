@@ -75,9 +75,9 @@ public class MainActivity extends Activity {
                             "display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;text-align:center;'>" +
                             "<h1 style='color:#f5c438;margin-bottom:10px;'>Game Night Hub</h1>" +
                             "<p style='color:#cbd5e1;margin-bottom:22px;'>Could not reach GitHub Pages. Check your TV Wi-Fi connection.</p>" +
-                            "<button onclick="location.href='" + HUB_URL + "'" " +
-                            "style='background:#f5c438;color:#111827;border:none;border-radius:10px;padding:14px 28px;font-size:18px;font-weight:800;'>" +
-                            "Retry Connection</button></body></html>";
+                                                   "<a href='" + HUB_URL + "' " +
+                        "style='background:#f5c438;color:#111827;text-decoration:none;border-radius:10px;padding:14px 28px;font-size:18px;font-weight:800;'>" +
+                        "Retry Connection</a></body></html>";
                     view.loadDataWithBaseURL(HUB_URL, retryHtml, "text/html", "UTF-8", null);
                 }
             }
